@@ -80,4 +80,5 @@ const ARTWORKS = [
   { src: "images/sporty.jpeg",              title: "Sporty",              medium: "Marker",         year: "2026", collection: "marker"         },
   { src: "images/wheels.jpeg",              title: "Wheels",              medium: "Marker",         year: "2026", collection: "marker"         },
   { src: "images/campfire.jpg",            title: "Campfire",            medium: "Marker",         year: "2026", collection: "marker"         },
+  { src: "images/queen.png",                title: "Queen",               medium: "Graphite",       year: "2026", collection: "graphite"       },
 ];
